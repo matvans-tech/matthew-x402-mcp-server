@@ -1,0 +1,24 @@
+{
+  "name": "@matvans-tech/matthew-x402-mcp-server",
+  "version": "26.0.0",
+  "description": "Stdio-to-Streamable-HTTP bridge & remote MCP server for Matthew x402 Crypto Intelligence & 7-DEX Quote Hub",
+  "main": "index.js",
+  "bin": {
+    "matthew-x402-mcp": "./index.js"
+  },
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/matvans-tech/matthew-x402-mcp-server.git"
+  },
+  "keywords": [
+    "mcp",
+    "x402",
+    "defi",
+    "1inch",
+    "solana",
+    "base",
+    "crypto"
+  ]
+}
