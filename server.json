@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.matvans-tech/matthew-x402-hub",
+  "description": "Non-custodial 7-DEX omnichain swap router (1inch v6.1, Jupiter Pro, 0x v2, LI.FI) + 9 x402 v2 DeFi/Quant intelligence oracles.",
+  "repository": {
+    "url": "https://github.com/matvans-tech/matthew-x402-mcp-server",
+    "source": "github"
+  },
+  "version": "26.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://matthew-x402-protocol-hub.pages.dev/mcp"
+    }
+  ]
+}
