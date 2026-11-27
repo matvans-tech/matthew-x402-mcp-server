@@ -1,0 +1,6 @@
+startCommand:
+  type: http
+  configSchema:
+    type: object
+    properties: {}
+  url: "https://matthew-x402-protocol-hub.pages.dev/mcp"
