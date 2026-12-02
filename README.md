@@ -1,20 +1,22 @@
-# Matthew Sovereign x402 Omni-Oracle & 7-DEX MCP Server
+# Matthew Sovereign x402 MCP Server & Cross-Chain Bridge Hub
 
-Public Streamable HTTP MCP server & `x402 v2` agent intelligence endpoints hosted at [https://matthew-x402-protocol-hub.pages.dev](https://matthew-x402-protocol-hub.pages.dev).
+Live Non-Custodial **Cross-Chain Bridge (LI.FI `matt-vans` & Relay) + 8-DEX Aggregator + HTTP 402 (`x402 v2`) Intelligence Hub**:
+- **Live Terminal:** https://matthew-x402-protocol-hub.pages.dev
+- **Bridge Quote API (with human symbols & amounts):**
+  ```bash
+  curl -s "https://matthew-x402-protocol-hub.pages.dev/api/bridge/quote?fromChain=base&toChain=solana&fromToken=USDC&toToken=USDC&humanAmount=100&tier=agent"
+  ```
+- **Swap Quote API:**
+  ```bash
+  curl -s "https://matthew-x402-protocol-hub.pages.dev/api/swap/quote?fromChain=base&toChain=base&fromToken=USDC&toToken=ETH&humanAmount=50&tier=agent"
+  ```
+- **Embeddable Zero-Custody Bridge/Swap Widget:**
+  ```html
+  <div data-matthew-swap-widget data-from-chain="base" data-to-chain="solana" data-from-token="USDC" data-to-token="USDC" data-amount="100"></div>
+  <script src="https://matthew-x402-protocol-hub.pages.dev/widget.js"></script>
+  ```
 
-## Quick Connect (Streamable HTTP MCP)
-
-```json
-{
-  "mcpServers": {
-    "matthew-x402-hub": {
-      "url": "https://matthew-x402-protocol-hub.pages.dev/mcp"
-    }
-  }
-}
-```
-
-## Capabilities
-- **7-DEX Non-Custodial Quote & Build Router:** 1inch Pathfinder v6.1, Jupiter v1 Pro, 0x AllowanceHolder v2, LI.FI (`matt-vans`), OpenOcean v4, KyberSwap v1, Odos v2.
-- **8 Live MCP Tools:** `get_free_crypto_live_signal`, `get_x402_oracle_catalog`, `get_best_multichain_swap_quote`, `preview_anti_rug_audit`, `preview_stoikov_l2_sniper`, `preview_quant_regime`, `preview_funding_carry_arb`, `preview_whale_hyperliquid_squeezes`.
-- **9 `x402 v2` Base / Arbitrum / Polygon / Solana Paid Endpoints** with JSON Schema `2020-12` Bazaar discovery extensions.
+## Supported Venues & Fee Tiers
+- **Venues:** LI.FI Omnichain (`matt-vans`), Relay Instant Solver, 1inch v6.1, Odos SOR v2, 0x Swap v2 RFQ, OpenOcean v4, KyberSwap v1, Jupiter v1 Pro (Solana `VersionedTransaction` builder).
+- **Fees:** 0.25% Cross-Chain UI (0.15% M2M Agent) / 0.20% Same-Chain UI (0.10% M2M Agent) — 0% custody, fail-closed audited router allowlist.
+- **Discovery & Oracles:** `/.well-known/x402`, `/openapi.json`, `/mcp/server.json`, `/llms.txt`, `/.well-known/agent-card.json`.
